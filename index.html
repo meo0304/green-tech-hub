@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Tech Hub</title>
+  <meta name="description" content="Green Tech Hub - Nền tảng kết nối các giải pháp công nghệ xanh cho tương lai bền vững." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a href="#home" class="logo">Green Tech Hub</a>
+      <div class="nav-links">
+        <a href="#solutions">Giải pháp</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#contact">Liên hệ</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Technology for a Greener Future</span>
+          <h1>Kết nối công nghệ xanh, lan tỏa giá trị bền vững</h1>
+          <p>
+            Green Tech Hub là nền tảng giới thiệu các giải pháp công nghệ hỗ trợ bảo vệ môi trường,
+            tối ưu tài nguyên và thúc đẩy phát triển bền vững cho doanh nghiệp.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#solutions">Khám phá giải pháp</a>
+            <a class="btn btn-secondary" href="#contact">Trở thành đối tác</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>Tác động tích cực</h2>
+          <ul>
+            <li>Giảm chi phí vận hành nhờ công nghệ tiết kiệm năng lượng</li>
+            <li>Tăng hiệu quả sản xuất và quản lý tài nguyên</li>
+            <li>Xây dựng hình ảnh thương hiệu xanh với khách hàng</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="solutions" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Solutions Section</span>
+          <h2>3 giải pháp tiêu biểu</h2>
+          <p>Các giải pháp mẫu dành cho doanh nghiệp đang tìm kiếm mô hình tăng trưởng xanh.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Solar Energy</h3>
+            <p>
+              Tích hợp hệ thống điện mặt trời giúp giảm phụ thuộc vào lưới điện truyền thống,
+              tiết kiệm chi phí và giảm phát thải carbon.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Waste Management</h3>
+            <p>
+              Giải pháp theo dõi, phân loại và tối ưu quy trình xử lý rác thải nhằm tăng hiệu suất
+              và nâng cao tỷ lệ tái chế.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Smart Irrigation</h3>
+            <p>
+              Hệ thống tưới tiêu thông minh sử dụng cảm biến để cung cấp lượng nước phù hợp,
+              giảm lãng phí và tăng năng suất nông nghiệp.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section alt-bg">
+      <div class="container two-col">
+        <div>
+          <span class="eyebrow">About Project</span>
+          <h2>Vì sao chọn Green Tech Hub?</h2>
+          <p>
+            Chúng tôi hướng tới vai trò cầu nối giữa các nhà cung cấp giải pháp xanh và các đối tác
+            đang cần chuyển đổi số gắn với phát triển bền vững.
+          </p>
+        </div>
+        <ul class="check-list">
+          <li>Giao diện hiện đại, dễ tiếp cận trên mọi thiết bị</li>
+          <li>Nội dung tập trung vào giá trị thực tế của từng giải pháp</li>
+          <li>Biểu mẫu liên hệ nhanh để hỗ trợ tư vấn và hợp tác</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-wrap">
+        <div>
+          <span class="eyebrow">Contact Form</span>
+          <h2>Để lại thông tin liên hệ</h2>
+          <p>Chúng tôi sẽ phản hồi sớm để tư vấn giải pháp phù hợp cho doanh nghiệp của bạn.</p>
+        </div>
+
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="fullName">Họ và tên</label>
+            <input id="fullName" name="fullName" type="text" placeholder="Nguyễn Văn A" />
+            <small class="error-message"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="email@company.com" />
+            <small class="error-message"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Lời nhắn</label>
+            <textarea id="message" name="message" rows="5" placeholder="Nhập nhu cầu hợp tác hoặc tư vấn..."></textarea>
+            <small class="error-message"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Gửi thông tin</button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 Green Tech Hub. All rights reserved.</p>
+      <p>Email: partner@greentechhub.vn</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
